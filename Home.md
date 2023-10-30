@@ -1,4 +1,11 @@
 Welcome to the starsector-mod-JapaneseFonts wiki!
 
+# コンテンツ
+
 - [[Bitmap Font Generator について]]
 - [[バニラのfntファイル一覧]]
+
+# References
+
+- [Alex の投稿](https://fractalsoftworks.com/forum/index.php?topic=17921.msg281079#msg281079)
+- [How to change the font used in game](https://fractalsoftworks.com/forum/index.php?topic=5481.0)
