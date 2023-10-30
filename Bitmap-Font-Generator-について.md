@@ -14,7 +14,5 @@
     - 空白を消してあげる。
     - ダブルクォートで囲まれているのでいけそうに思えるが罠。
 
----
-
 [AngelCode]: https://www.angelcode.com/
 [Bitmap Font Generator]: https://www.angelcode.com/products/bmfont/
