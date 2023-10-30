@@ -11,3 +11,4 @@ Welcome to the starsector-mod-JapaneseFonts wiki!
 
 - [Alex の投稿](https://fractalsoftworks.com/forum/index.php?topic=17921.msg281079#msg281079)
 - [How to change the font used in game](https://fractalsoftworks.com/forum/index.php?topic=5481.0)
+- [中国語版 TruthOriginem/Starsector-096-Localization](https://github.com/TruthOriginem/Starsector-096-Localization)
