@@ -3,6 +3,7 @@ Welcome to the starsector-mod-JapaneseFonts wiki!
 # コンテンツ
 
 - [[Bitmap Font Generator について]]
+- [[フォント生成のメモ]]
 - [[バニラのfntファイル一覧]]
 - [[このModのfntファイル一覧]]
 - [[フォント調査]]
