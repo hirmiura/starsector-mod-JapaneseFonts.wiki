@@ -6,6 +6,7 @@ Welcome to the starsector-mod-JapaneseFonts wiki!
 - [[フォント生成のメモ]]
 - [[バニラのfntファイル一覧]]
 - [[このModのfntファイル一覧]]
+- [[[フォント使用状況調査]]
 - [[フォント調査]]
 
 # References
